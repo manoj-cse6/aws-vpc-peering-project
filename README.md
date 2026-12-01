@@ -49,10 +49,8 @@ Implemented AWS VPC Peering to establish secure private network connectivity bet
 ## Project Screenshots
 
 ### PuTTY Connectivity Tests
-
-![Screenshot 1](screenshots/01-EC2-Instance-Connectivity.png)
-
-![Screenshot 2](screenshots/02-Ping-Test-Results.png)
+![EC2 Connectivity](01-EC2-Instance-Connectivity.png)
+![Ping Test](02-Ping-Test-Results.png)
 
 ## Technologies Used
 
